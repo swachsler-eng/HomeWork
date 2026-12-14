@@ -1,5 +1,5 @@
 import Header from './Header'
-import { useState ,useEffect} from 'react'
+import { useState, useEffect } from 'react'
 import './App.css'
 import RecipeDisplay from './RecipeDiplay'
 import RecipeSelect from './RecipeSelect';
@@ -10,7 +10,8 @@ function App() {
   const [recipe, setRecipe] = useState([]);
   const [selectedRecipe, setSelectedRecipe] = useState(null);
   const [addingRecipe, setAddingRecipe] = useState(false);
-console.log(selectedRecipe)
+
+  console.log(selectedRecipe)
   useEffect(() => {
     (async () => {
       try {
@@ -22,7 +23,7 @@ console.log(selectedRecipe)
         console.log(result);
         setRecipe(result);
         console.log([...result, { "name": "bread" }]);
-        setRecipe(prev=>[...prev, { "name": "bread", "ingredients": ["flour", "water", "yeast"] }]);
+        setRecipe(prev => [...prev, { "name": "bread", "ingredients": ["flour", "water", "yeast"] }]);
         console.log(recipe);
       } catch (e) {
         console.error(e);
@@ -33,21 +34,21 @@ console.log(selectedRecipe)
   const addRecip = (e) => {
     setRecipe(prev => [...prev, e]);
     setAddingRecipe(prev => !prev);
-   }
+  }
   return (
     <>
       <Header />
-       <RecipeSelect recipes={recipe} setSelectedRecipe={setSelectedRecipe}/>
-      
+      <RecipeSelect recipes={recipe} setSelectedRecipe={setSelectedRecipe} />
+
       {
         selectedRecipe ?
           <RecipeDisplay recipes={selectedRecipe} /> :
           <NoRecipe></NoRecipe>
       }
-      {!addingRecipe&&<button onClick={() => setAddingRecipe(prev => !prev)} >
+      {!addingRecipe && <button onClick={() => setAddingRecipe(prev => !prev)} >
         add recipe
       </button>}
-      
+
       {addingRecipe && <AddRecipe onAddRecipe={addRecip} />}
     </>
   )

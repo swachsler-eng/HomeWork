@@ -8,15 +8,15 @@ export default function AddRecipe({ onAddRecipe }) {
                 const ingredients = e.target.ingredients.value.split(',')
                 onAddRecipe({ name, ingredients })
             }}>
-                <label>name
-                    <input type="text" id="name"></input>
+                <label>
+                    name:<input type="text" id="name"></input>
                 </label>
-                <label>ingredients (separate with commas)
-                    <input type="text" id="ingredients"></input>
+                <label>
+                    ingredients (separate with commas):<input type="text" id="ingredients"></input>
                 </label>
-                
+
                 <button type="submit">Add Recipe</button>
-        </form>
+            </form>
         </>
     )
 }
