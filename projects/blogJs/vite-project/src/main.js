@@ -88,7 +88,7 @@ async function toggleComments(postId, box, btn) {
             const r = await fetch(`https://jsonplaceholder.typicode.com/comments?postId=${postId}`)
             if (!r.ok) throw new Error(`${r.status}-${r.statusText}`)
             const comments = await r.json()
-            box.innerHTML=comments.map(c=>`
+            box.innerHTML = comments.map(c => `
                 <div class="comment">
                 <strong>${c.body}</strong>
                 </div>`).join('')
@@ -96,10 +96,13 @@ async function toggleComments(postId, box, btn) {
             console.error(e)
             return
         }
+    }
+        console.log(box.hidden)
         box.hidden = !box.hidden
+         console.log(box.hidden)
         btn.textContent = box.hidden ? 'View Comments' : 'Hide Comments'
     }
-}
+
 async function handlePostClick(e, post) {
     console.log(e.currentTarget)
 

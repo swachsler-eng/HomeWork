@@ -41,3 +41,13 @@ a{
 .blogContent:hover{
   cursor: pointer;
 }
+.comments {
+  margin: 1em 2em;
+  padding-left: 1em;
+  border-left: 3px solid rgb(208, 60, 241);
+  text-align: left;
+}
+.comment {
+  padding: 0.5em 0;
+  border-bottom: 1px solid #ddd;
+}
