@@ -5,6 +5,7 @@ import './index.css'
 import App from './App.jsx'
 import Users from './Users.jsx'
 import Blogs from './Blogs.jsx'
+import Posts from './Posts.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -13,7 +14,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/" element={<App />}>
           <Route path="users" element={<Users />} />
           <Route path="/users/:userId" element={<Blogs />} />
-          {/* <Route path="/users/:userId/:postId" element={<PostDetails />} /> */}
+          <Route path="/users/:userId/:postId" element={<Posts />} />
         </Route>
         {/* <Route path="*" element={<Navigate to="/" replace />} /> */}
       </Routes>

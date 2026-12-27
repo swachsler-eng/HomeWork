@@ -28,7 +28,7 @@ function Users() {
             {users.map((u) => {
                 return (<div key={u.id}>
                     <h2>{u.name}</h2>
-                    <button onClick={() => navigate(`/users/${u.id}`)}>View Posts</button>
+                    <button onClick={() => navigate(`${u.id}`)}>View Posts</button>
                 </div>)
             })}
         </>
