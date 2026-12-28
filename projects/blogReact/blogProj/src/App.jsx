@@ -7,8 +7,13 @@ function App() {
   return (
     <>
       <Header />
-      <SideBar />
-      <Outlet />
+      <div className='main'>
+        <SideBar />
+        <div className='blog'>
+          <Outlet  />
+        </div>
+      </div>
+
     </>
   )
 }
