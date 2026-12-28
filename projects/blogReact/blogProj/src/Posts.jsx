@@ -26,7 +26,7 @@ function Posts() {
         <>
             <h2>Comments</h2>
             {comments.map(c => {
-                return( <div>
+                return( <div key={c.id} className="card">
                     <h2>{c.name}</h2>
                     <p>{ c.body}</p>
             </div>)

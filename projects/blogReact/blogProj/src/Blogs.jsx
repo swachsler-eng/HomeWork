@@ -5,7 +5,7 @@ export default function Blogs() {
     const { userId } = useParams();
     const [blogs, setBlogs] = useState([]);
     const nav = useNavigate();
-const commentBox= document.createElement('template')
+
     useEffect(() => {
         (async () => {
             try {
@@ -30,7 +30,7 @@ const commentBox= document.createElement('template')
             <div>Blogs</div>
             {blogs.map((b => {
                 return (
-                    <div>
+                    <div key={b.id} className="card">
                         <h2>{b.title}</h2><p>{b.body}</p>
                         
                     <button onClick={()=>nav(`${b.id}`)}>view comments</button>
