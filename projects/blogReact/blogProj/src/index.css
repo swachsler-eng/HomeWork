@@ -90,6 +90,23 @@ button {
   transition: background 0.2s;
 }
 
-button:hover {
+button:hover:not(:disabled) {
   background: rgb(208, 60, 241);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pager {
+  display: flex;
+  justify-content: space-between;   /* prev goes far left, next goes far right */
+  margin-top: 0.5rem;
+}
+
+.pager button {
+  padding: 0.3rem 0.9rem;
+  font-size: 0.85rem;
+  border-radius: 999px;             /* pill shape */
 }
