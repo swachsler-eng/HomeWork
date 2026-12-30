@@ -24,7 +24,7 @@ function Users() {
     }, [])
     return (
         <>
-            <h2>Users</h2>
+
             {users.map((u) => {
                 return (<div key={u.id} className="card">
                     <h2>{u.name}</h2>

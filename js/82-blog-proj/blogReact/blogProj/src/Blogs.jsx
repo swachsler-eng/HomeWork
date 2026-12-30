@@ -5,7 +5,7 @@ import BlogBlock from './BlogBlock';
 export default function Blogs() {
     const { userId } = useParams();
     const [blogs, setBlogs] = useState([]);
- 
+
     const pageNum = 1;
 
     useEffect(() => {
@@ -29,7 +29,7 @@ export default function Blogs() {
     )
     return (
         <>
-            <div>Blogs</div>
+
             <BlogBlock blogs={blogs} num={pageNum} />
             {/* {blogs.map((b => {
                 return (

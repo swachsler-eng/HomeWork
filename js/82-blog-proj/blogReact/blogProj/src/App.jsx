@@ -10,7 +10,7 @@ function App() {
       <div className='main'>
         <SideBar />
         <div className='blog'>
-          <Outlet  />
+          <Outlet />
         </div>
       </div>
 
