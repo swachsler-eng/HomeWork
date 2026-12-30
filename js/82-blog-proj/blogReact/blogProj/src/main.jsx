@@ -6,7 +6,7 @@ import App from './App.jsx'
 import Users from './Users.jsx'
 import Blogs from './Blogs.jsx'
 import Posts from './Posts.jsx'
-import Index from './index.jsx'
+import Index from './Index.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
